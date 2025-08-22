@@ -1,0 +1,18 @@
+[
+    {
+        "name": "Holiday pictures2",
+        "conditions": [
+            {
+                "type": "extension",
+                "value": [
+                    ".txt",
+                    ".pdf"
+                ]
+            }
+        ],
+        "action": {
+            "type": "move",
+            "value": "images"
+        }
+    }
+]
